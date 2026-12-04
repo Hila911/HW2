@@ -53,7 +53,7 @@ public class PacmanPlayer extends PacmanGameObject {
 				addScore(bonus.bonusScore);
 				inventory.collect(bonus);
 				Vector2 inventory_position = inventorycomp.getInventoryPosition();
-				bonus.getTransformComponent().position.add(inventory_position);
+				bonus.getTransformComponent().position = inventory_position;
 					
 			}
 			// addScore(bonus.bonusScore);
